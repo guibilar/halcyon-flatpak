@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=net.bilars.Halcyon
+Branch=stable
+Title=Halcyon
+Url=https://guibilar.github.io/halcyon-flatpak/repo/
+IsRuntime=false
+SuggestRemoteName=halcyon
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+GPGKey=mDMEawoaCBYJKwYBBAHaRw8BAQdAPeJQWte8/Bjk37xOpgkT+b+prEy4VHWPrcucNkqSh4a0GkhhbGN5b24gRmxhdHBhayByZXBvc2l0b3J5iJAEExYKADgWIQQS9MQE5G8Ei/mz3QC2Yv5HrqB8YAUCawoaCAIbAwULCQgHAgYVCgkICwIEFgIDAQIeAQIXgAAKCRC2Yv5HrqB8YExeAQD+eP0BhSj+ZH+Pr94ZozwDjnhKhMEjSmxoYxpiEf4SogD/S/uhZCQgYF9XlYp20cQ2H2dAZgpZDfu19Coz5O9zZQk=
