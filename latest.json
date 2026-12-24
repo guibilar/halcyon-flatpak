@@ -1,0 +1,1 @@
+{"version":"0.8.4","released":"2026-12-24","notes":"Video playback uses mpv 0.42.0, with libplacebo 7.387.0 and libass 0.17.5, on the KDE 6.11 runtime. YouTube uses yt-dlp 2026.12.12 and deno 2.9.9, so videos keep playing after recent YouTube changes. A cookies.txt beside the settings is now used for every YouTube video, a \"not a bot\" check gives a …"}
